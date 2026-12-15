@@ -1,6 +1,11 @@
 <div align="center">
 
-# ESTC: TypeScript-to-ExtendScript build and compatibility tooling for Adobe ExtendScript (ES3)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-hero/hero-still.svg">
+  <img src="assets/readme-hero/hero.svg" alt="ESTC. TypeScript to ExtendScript. A source lattice passes through a compatibility gate and resolves into an ordered target artifact." width="100%">
+</picture>
+
+TypeScript-to-ExtendScript build and compatibility tooling for Adobe ExtendScript (ES3)
 
 ## ExtendScript Toolchain = ESTC
 

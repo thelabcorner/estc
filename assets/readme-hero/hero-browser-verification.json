@@ -1,0 +1,34 @@
+{
+  "repo": "estc",
+  "svgSha256": "ad6b5baa01e30010cf728c83d712abd2b0d73239de65b865f666094bb0888501",
+  "stillSha256": "4c2f9b34d62bcf8a3fbde5ded5cc9823cd347fc4c814ab6565c26e71b87fadb4",
+  "browser": "Chromium 159.0.8154.59",
+  "viewport": [
+    600,
+    200
+  ],
+  "checks": {
+    "visibleLabels": 2,
+    "titleAndSubtitleBounds": [
+      {
+        "x": 44,
+        "w": 226.57904052734375,
+        "y": 134,
+        "h": 102
+      },
+      {
+        "x": 47,
+        "w": 232.40057373046875,
+        "y": 231,
+        "h": 22
+      }
+    ],
+    "sampledFrames": 4,
+    "distinctFrames": 4,
+    "pixelIdenticalLoopSeam": true,
+    "reducedMotion": true,
+    "standaloneImagePlayback": true,
+    "reducedMotionPictureSource": true,
+    "scriptless": true
+  }
+}

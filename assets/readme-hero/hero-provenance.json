@@ -1,0 +1,96 @@
+{
+  "repo": "estc",
+  "title": "ESTC",
+  "subtitle": "TypeScript to ExtendScript.",
+  "description": "A source lattice passes through a compatibility gate and resolves into an ordered target artifact.",
+  "versions": {
+    "sieve": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
+    "phasor": "00c45d604b15c9178000f2b9d264e4b5a2deba2d"
+  },
+  "viewBox": [
+    0,
+    0,
+    1200,
+    400
+  ],
+  "duration": 8000,
+  "fps": 16,
+  "svgSha256": "ad6b5baa01e30010cf728c83d712abd2b0d73239de65b865f666094bb0888501",
+  "stillSha256": "4c2f9b34d62bcf8a3fbde5ded5cc9823cd347fc4c814ab6565c26e71b87fadb4",
+  "sieveReport": {
+    "strategy": "hybrid",
+    "objective": "playback",
+    "width": 216,
+    "height": 156,
+    "columns": 216,
+    "rows": 156,
+    "cells": 33696,
+    "intervals": 128,
+    "sampleCount": 4346784,
+    "durationMs": 8000,
+    "fps": 16,
+    "bytes": 369681,
+    "staticCells": 31097,
+    "dynamicCells": 2599,
+    "changedCells": 5236,
+    "loopSeamCells": 0,
+    "cohorts": 555,
+    "tracks": 263,
+    "paths": 264,
+    "geometryCopies": 8882,
+    "selectionScore": 1446929,
+    "candidateBytes": {
+      "frames": 2746789,
+      "cohorts": 265448,
+      "intervals": 262785,
+      "dyadic": 437321,
+      "hybrid": 369681
+    },
+    "candidateMetrics": {
+      "frames": {
+        "bytes": 2746789,
+        "tracks": 1,
+        "paths": 2,
+        "geometryCopies": 98040,
+        "score": 10991252,
+        "peakVisibleTracks": 1
+      },
+      "cohorts": {
+        "bytes": 265448,
+        "tracks": 555,
+        "paths": 556,
+        "geometryCopies": 2599,
+        "score": 2538728
+      },
+      "intervals": {
+        "bytes": 262785,
+        "tracks": 535,
+        "paths": 536,
+        "geometryCopies": 2684,
+        "score": 2454145,
+        "peakVisibleTracks": 107
+      },
+      "dyadic": {
+        "bytes": 437321,
+        "tracks": 252,
+        "paths": 253,
+        "geometryCopies": 11448,
+        "score": 1469513,
+        "peakVisibleTracks": 7
+      },
+      "hybrid": {
+        "bytes": 369681,
+        "tracks": 263,
+        "paths": 264,
+        "geometryCopies": 8882,
+        "score": 1446929,
+        "peakVisibleTracks": 18
+      }
+    },
+    "skippedCandidates": [],
+    "skipReasons": {},
+    "frameError": "zero at sampled grid states",
+    "continuousError": "not certified"
+  },
+  "phasorReport": null
+}
