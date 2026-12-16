@@ -64,7 +64,13 @@ function sharedBase64Fragments(espack, cwd, autoRuntime) {
     }
     const text = fs.readFileSync(autoRuntime, 'utf8');
     rejectDirectives(text, autoRuntime);
-    return [text];
+    // The slim ESB64 vendor publishes its global facade. Re-evaluating a
+    // deferred composition must not replace an already activated full codec
+    // before ESPACK checks its registered library contract.
+    return [
+      'if (typeof $ === "undefined" || !$.global || !$.global.ESB64 || typeof $.global.ESB64.atob !== "function" || typeof $.global.ESB64.utf8Decode !== "function") {\n' +
+      text + '\n}'
+    ];
   }
 
   const value = espack.sharedBase64;

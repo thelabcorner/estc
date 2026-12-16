@@ -1,6 +1,6 @@
 {
   "name": "extendscript-toolchain",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Deterministic TypeScript-to-Adobe-ExtendScript build, type, grammar, compatibility, and live-parse tooling",
   "license": "MIT",

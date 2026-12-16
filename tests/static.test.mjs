@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
+import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 
 import { buildProject, normalizeForExtendScript } from '../src/build.mjs';
@@ -678,4 +679,17 @@ test('ESPACK auto shared-base64 sentinel survives config normalization', async (
   const inline = composeEspack(inlineAuto);
   assert.equal(inline.metadata.deferB64, false);
   assert.equal(inline.metadata.base64Mode, 'inline');
+});
+
+test('ESPACK shared auto codec preserves an activated ESB64 facade', async () => {
+  const config = await loadConfig({cwd:path.join(FIXTURES,'integration')});
+  config.espack = {...config.espack,deferB64:true,sharedBase64:'auto',manifestOut:null,esb64Runtime:path.join(FIXTURES,'tools','esb64','dist','vendor-esb64-runtime.js')};
+  const result=composeEspack(config);
+  const full={atob(){},utf8Decode(){}};
+  const context=vm.createContext({$: {global:{ESB64:full}}});
+  vm.runInContext(result.sharedBase64.join('\n'),context);
+  assert.equal(context.$.global.ESB64,full);assert.equal(context.ESB64_SAFE_RUNTIME_STUB,undefined);
+  const fresh=vm.createContext({$: {global:{}}});
+  vm.runInContext(result.sharedBase64.join('\n'),fresh);
+  assert.equal(fresh.ESB64_SAFE_RUNTIME_STUB,1);
 });
