@@ -2,7 +2,7 @@
   "repo": "estc",
   "title": "ESTC",
   "subtitle": "TypeScript to ExtendScript.",
-  "description": "A source lattice passes through a compatibility gate and resolves into an ordered target artifact.",
+  "description": "Type annotations are removed from a conservative source specimen. The generated ES3 target passes an illustrative compatibility gate before a host-side design preview is produced.",
   "versions": {
     "sieve": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
     "phasor": "00c45d604b15c9178000f2b9d264e4b5a2deba2d"
@@ -13,78 +13,78 @@
     1200,
     400
   ],
-  "duration": 8000,
+  "duration": 10000,
   "fps": 16,
-  "svgSha256": "ad6b5baa01e30010cf728c83d712abd2b0d73239de65b865f666094bb0888501",
-  "stillSha256": "4c2f9b34d62bcf8a3fbde5ded5cc9823cd347fc4c814ab6565c26e71b87fadb4",
+  "svgSha256": "c456391c68f005808ddf79e1a83d4a9c87f46d98e2051ef641cf9c0c37d839ae",
+  "stillSha256": "d569b0d2389436e41706ebe2a7e72ae5efc3817d085a166a9e5744d2626feab1",
   "sieveReport": {
-    "strategy": "hybrid",
+    "strategy": "cohorts",
     "objective": "playback",
-    "width": 216,
-    "height": 156,
-    "columns": 216,
-    "rows": 156,
-    "cells": 33696,
-    "intervals": 128,
-    "sampleCount": 4346784,
-    "durationMs": 8000,
+    "width": 320,
+    "height": 224,
+    "columns": 320,
+    "rows": 224,
+    "cells": 71680,
+    "intervals": 160,
+    "sampleCount": 11540480,
+    "durationMs": 10000,
     "fps": 16,
-    "bytes": 369681,
-    "staticCells": 31097,
-    "dynamicCells": 2599,
-    "changedCells": 5236,
+    "bytes": 121975,
+    "staticCells": 67321,
+    "dynamicCells": 4359,
+    "changedCells": 8718,
     "loopSeamCells": 0,
-    "cohorts": 555,
-    "tracks": 263,
-    "paths": 264,
-    "geometryCopies": 8882,
-    "selectionScore": 1446929,
+    "cohorts": 1,
+    "tracks": 1,
+    "paths": 1,
+    "geometryCopies": 4359,
+    "selectionScore": 126071,
     "candidateBytes": {
-      "frames": 2746789,
-      "cohorts": 265448,
-      "intervals": 262785,
-      "dyadic": 437321,
-      "hybrid": 369681
+      "frames": 121939,
+      "cohorts": 121975,
+      "intervals": 121976,
+      "dyadic": 609374,
+      "hybrid": 121976
     },
     "candidateMetrics": {
       "frames": {
-        "bytes": 2746789,
+        "bytes": 121939,
         "tracks": 1,
-        "paths": 2,
-        "geometryCopies": 98040,
-        "score": 10991252,
+        "paths": 1,
+        "geometryCopies": 4359,
+        "score": 491852,
         "peakVisibleTracks": 1
       },
       "cohorts": {
-        "bytes": 265448,
-        "tracks": 555,
-        "paths": 556,
-        "geometryCopies": 2599,
-        "score": 2538728
+        "bytes": 121975,
+        "tracks": 1,
+        "paths": 1,
+        "geometryCopies": 4359,
+        "score": 126071
       },
       "intervals": {
-        "bytes": 262785,
-        "tracks": 535,
-        "paths": 536,
-        "geometryCopies": 2684,
-        "score": 2454145,
-        "peakVisibleTracks": 107
+        "bytes": 121976,
+        "tracks": 1,
+        "paths": 1,
+        "geometryCopies": 4359,
+        "score": 126072,
+        "peakVisibleTracks": 1
       },
       "dyadic": {
-        "bytes": 437321,
-        "tracks": 252,
-        "paths": 253,
-        "geometryCopies": 11448,
-        "score": 1469513,
-        "peakVisibleTracks": 7
+        "bytes": 609374,
+        "tracks": 5,
+        "paths": 5,
+        "geometryCopies": 21795,
+        "score": 629854,
+        "peakVisibleTracks": 1
       },
       "hybrid": {
-        "bytes": 369681,
-        "tracks": 263,
-        "paths": 264,
-        "geometryCopies": 8882,
-        "score": 1446929,
-        "peakVisibleTracks": 18
+        "bytes": 121976,
+        "tracks": 1,
+        "paths": 1,
+        "geometryCopies": 4359,
+        "score": 126072,
+        "peakVisibleTracks": 1
       }
     },
     "skippedCandidates": [],
@@ -92,5 +92,175 @@
     "frameError": "zero at sampled grid states",
     "continuousError": "not certified"
   },
-  "phasorReport": null
+  "phasorReport": {
+    "status": "exact",
+    "guarantee": "structural-under-preconditions-not-browser-certified",
+    "effects": [
+      {
+        "target": "story-motion-1",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-3",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-3",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-3",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-4",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-4",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-4",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-5",
+        "property": "width",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-6",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      }
+    ],
+    "bytes": 4071
+  },
+  "design": {
+    "revision": 4,
+    "language": "NCM Illustrator-inspired semantic workflow",
+    "conceptualNotProtocolTrace": true,
+    "semanticDescription": "Type annotations are removed from a conservative source specimen. The generated ES3 target passes an illustrative compatibility gate before a host-side design preview is produced.",
+    "artboard": [
+      320,
+      224
+    ],
+    "visibleText": "title and subtitle only",
+    "timeline": {
+      "in": [
+        0.03,
+        0.12
+      ],
+      "out": [
+        0.59,
+        0.72
+      ],
+      "event": [
+        0.12,
+        0.59
+      ],
+      "result": [
+        0.6,
+        0.84
+      ],
+      "traces": [
+        {
+          "points": [
+            [
+              73,
+              101
+            ],
+            [
+              73,
+              121
+            ]
+          ],
+          "start": 0.18,
+          "end": 0.37
+        },
+        {
+          "points": [
+            [
+              119,
+              150
+            ],
+            [
+              150,
+              150
+            ]
+          ],
+          "start": 0.43,
+          "end": 0.58
+        }
+      ]
+    },
+    "proof": {
+      "typescript": "var p: number[][] = [[-54,-39],[0,-65],[54,-39],[54,-3],[0,25],[-54,-3]];\nvar a = doc.pathItems.add();\na.setEntirePath(p);\na.closed = true;",
+      "es3": "var p = [[-54,-39],[0,-65],[54,-39],[54,-3],[0,25],[-54,-3]];\nvar a = doc.pathItems.add();\na.setEntirePath(p);\na.closed = true;",
+      "conceptualCompatibilityGate": true
+    },
+    "stillPhase": 0.6375,
+    "cellPitch": 1
+  }
 }

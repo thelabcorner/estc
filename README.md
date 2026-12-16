@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-hero/hero-still.svg">
-  <img src="assets/readme-hero/hero.svg" alt="ESTC. TypeScript to ExtendScript. A source lattice passes through a compatibility gate and resolves into an ordered target artifact." width="100%">
+  <img src="assets/readme-hero/hero.svg" alt="ESTC. TypeScript to ExtendScript. Type annotations are removed from a conservative source specimen. The generated ES3 target passes an illustrative compatibility gate before a host-side design preview is produced." width="100%">
 </picture>
 
 TypeScript-to-ExtendScript build and compatibility tooling for Adobe ExtendScript (ES3)
